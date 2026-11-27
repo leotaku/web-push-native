@@ -1,11 +1,6 @@
 [graph]
 all-features = true
 
-[advisories]
-ignore = [
-  { id = "RUSTSEC-2023-0071", reason = "RSA private key operations are not used, but they are available through the jwt-simple reexport" },
-]
-
 [licenses]
 allow = [
   "Apache-2.0",
