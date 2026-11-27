@@ -10,7 +10,7 @@ on:
 permissions: {}
 
 jobs:
-  fmt:
+  deny:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6.0.2
